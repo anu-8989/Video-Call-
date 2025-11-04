@@ -1,0 +1,104 @@
+/* Main container styling */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #2b5876, #4e4376);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Logo section */
+.logo {
+  height: 7em;
+  padding: 1.5em;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+.logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Smooth rotation for React logo */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 15s linear;
+  }
+}
+
+/* Card-like wrapper (optional for input/button container) */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 2.5em;
+  border-radius: 20px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  width: 350px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Input field */
+input[type="text"] {
+  width: 80%;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-top: 1em;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+input[type="text"]:focus {
+  box-shadow: 0 0 10px #61dafb;
+  transform: scale(1.03);
+}
+
+/* Button styling */
+button {
+  margin-top: 1.5em;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #61dafb;
+  color: #222;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover:enabled {
+  background: #4fa3d1;
+  transform: scale(1.05);
+}
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+/* Small footer text */
+.read-the-docs {
+  color: #ccc;
+  margin-top: 1.5em;
+  font-size: 0.9rem;
+}
